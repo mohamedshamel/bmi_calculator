@@ -27,7 +27,7 @@ A responsive Flutter application for calculating Body Mass Index (BMI), with a c
 
 **Result Screen**
 
-![Web result screen](screenshots/web-result.webp)
+![Web result screen](screenshots/web-result.png)
 
 ## Responsive Design
 
